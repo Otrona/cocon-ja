@@ -1,0 +1,640 @@
+# Japanese translations for cocon-files package.
+# Copyright (C) 2026 THE cocon-files'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the cocon-files package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cocon-files\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 21:57+0900\n"
+"PO-Revision-Date: 2026-12-24 21:57+0900\n"
+"Last-Translator: NAME <MAIL>\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ../src/cocon-files.c:93
+msgid "Copying"
+msgstr ""
+
+#: ../src/cocon-files.c:93
+msgid "Moving"
+msgstr ""
+
+#: ../src/cocon-files.c:93
+msgid "Linking"
+msgstr ""
+
+#: ../src/cocon-files.c:93
+msgid "Moving to trash"
+msgstr ""
+
+#: ../src/cocon-files.c:94
+msgid "Deleting"
+msgstr ""
+
+#: ../src/cocon-files.c:94
+msgid "Extracting"
+msgstr ""
+
+#: ../src/cocon-files.c:94
+msgid "Compressing"
+msgstr ""
+
+#: ../src/cocon-files.c:320 ../src/cocon-files.c:1643
+#: ../src/cocon-files.c:1671 ../src/cocon-files.c:1948
+#: ../src/cocon-files.c:2128
+msgid "_Cancel"
+msgstr ""
+
+#: ../src/cocon-files.c:342 ../src/cocon-files.c:1308
+msgid "Home"
+msgstr ""
+
+#: ../src/cocon-files.c:351 ../src/cocon-files.c:1311
+#: ../src/cocon-files.c:5907
+msgid "Trash"
+msgstr ""
+
+#: ../src/cocon-files.c:421 ../src/cocon-files.c:422
+msgid "copy"
+msgstr ""
+
+#: ../src/cocon-files.c:892 ../src/cocon-files.c:930
+msgid "Loading…"
+msgstr ""
+
+#: ../src/cocon-files.c:894 ../src/cocon-files.c:3579
+#, c-format
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] ""
+
+#: ../src/cocon-files.c:912
+#, c-format
+msgid "“%s” selected"
+msgstr ""
+
+#: ../src/cocon-files.c:915
+#, c-format
+msgid "%d item selected"
+msgid_plural "%d items selected"
+msgstr[0] ""
+
+#: ../src/cocon-files.c:917
+#, c-format
+msgid "%d item selected (%s)"
+msgid_plural "%d items selected (%s)"
+msgstr[0] ""
+
+#: ../src/cocon-files.c:932
+msgid "No results"
+msgstr ""
+
+#: ../src/cocon-files.c:932
+msgid "Folder is empty"
+msgstr ""
+
+#: ../src/cocon-files.c:1467 ../src/cocon-files.c:1651
+msgid "Not connected"
+msgstr ""
+
+#: ../src/cocon-files.c:1599
+msgid "The server key changed while connecting"
+msgstr ""
+
+#: ../src/cocon-files.c:1617
+#, c-format
+msgid ""
+"The key of %s is not the one known: someone may be in between, or the server"
+" was reinstalled. If its administrator confirms a new key, remove the old "
+"line for %s from ~/.ssh/known_hosts."
+msgstr ""
+
+#: ../src/cocon-files.c:1621 ../src/cocon-files.c:1624
+msgid "The server key changed"
+msgstr ""
+
+#: ../src/cocon-files.c:1633
+#, c-format
+msgid "First connection to %s"
+msgstr ""
+
+#: ../src/cocon-files.c:1640
+#, c-format
+msgid ""
+"The server identifies itself with this key:\n"
+"\n"
+"%s\n"
+"\n"
+"Connect if it is the one its administrator gave you. It is remembered for the next times."
+msgstr ""
+
+#: ../src/cocon-files.c:1644 ../src/cocon-files.c:1671
+msgid "C_onnect"
+msgstr ""
+
+#: ../src/cocon-files.c:1669
+msgid "Connect to Server"
+msgstr ""
+
+#: ../src/cocon-files.c:1676
+msgid "Server _address"
+msgstr ""
+
+#: ../src/cocon-files.c:1685
+msgid ""
+"SSH servers (sftp://, the default) and ftp://. Add to Bookmarks (Ctrl+D) to "
+"come back later."
+msgstr ""
+
+#: ../src/cocon-files.c:1705
+msgid "Not a server address"
+msgstr ""
+
+#: ../src/cocon-files.c:1738
+#, c-format
+msgid "%s on %s"
+msgstr ""
+
+#: ../src/cocon-files.c:1751
+msgid "Could not add the bookmark"
+msgstr ""
+
+#: ../src/cocon-files.c:1898
+msgid "Could not open the file"
+msgstr ""
+
+#: ../src/cocon-files.c:1934
+msgid "Could not run the program"
+msgstr ""
+
+#: ../src/cocon-files.c:1945
+#, c-format
+msgid "Run “%s” or display its content?"
+msgstr ""
+
+#: ../src/cocon-files.c:1947
+msgid "This text file is executable."
+msgstr ""
+
+#: ../src/cocon-files.c:1948
+msgid "_Display"
+msgstr ""
+
+#: ../src/cocon-files.c:1949
+msgid "_Run"
+msgstr ""
+
+#: ../src/cocon-files.c:2061
+msgid "Could not open a terminal"
+msgstr ""
+
+#: ../src/cocon-files.c:2121
+#, c-format
+msgid "A folder named “%s” already exists"
+msgstr ""
+
+#: ../src/cocon-files.c:2122
+#, c-format
+msgid "A file named “%s” already exists"
+msgstr ""
+
+#: ../src/cocon-files.c:2123
+#, c-format
+msgid "in %s"
+msgstr ""
+
+#: ../src/cocon-files.c:2124
+msgid "Apply to _all"
+msgstr ""
+
+#: ../src/cocon-files.c:2128 ../src/cocon-files.c:2184
+msgid "_Skip"
+msgstr ""
+
+#: ../src/cocon-files.c:2129
+msgid "_Keep Both"
+msgstr ""
+
+#: ../src/cocon-files.c:2130
+msgid "_Merge"
+msgstr ""
+
+#: ../src/cocon-files.c:2130
+msgid "_Replace"
+msgstr ""
+
+#: ../src/cocon-files.c:2174
+#, c-format
+msgid "Wrong password for “%s”"
+msgstr ""
+
+#: ../src/cocon-files.c:2174
+#, c-format
+msgid "“%s” is protected by a password"
+msgstr ""
+
+#: ../src/cocon-files.c:2177
+msgid "Enter the password to extract it."
+msgstr ""
+
+#: ../src/cocon-files.c:2184
+msgid "E_xtract"
+msgstr ""
+
+#: ../src/cocon-files.c:2472
+msgid "Cannot extract this file"
+msgstr ""
+
+#: ../src/cocon-files.c:2505 ../src/cocon-files.c:2605
+#: ../src/cocon-files.c:2644 ../src/cocon-files.c:2829
+msgid "The operation failed"
+msgstr ""
+
+#: ../src/cocon-files.c:2721
+msgid "Cannot copy a folder into itself"
+msgstr ""
+
+#: ../src/cocon-files.c:2733
+msgid "Cannot move a folder into itself"
+msgstr ""
+
+#: ../src/cocon-files.c:2784
+msgid "Cancel"
+msgstr ""
+
+#: ../src/cocon-files.c:2826
+#, c-format
+msgid "%d error during the operation"
+msgid_plural "%d errors during the operation"
+msgstr[0] ""
+
+#: ../src/cocon-files.c:2836
+#, c-format
+msgid "%d item cannot be moved to the trash. Delete it permanently?"
+msgid_plural "%d items cannot be moved to the trash. Delete them permanently?"
+msgstr[0] ""
+
+#: ../src/cocon-files.c:2838 ../src/cocon-files.c:2887
+#: ../src/cocon-files.c:2931
+msgid "Deleted items cannot be recovered."
+msgstr ""
+
+#: ../src/cocon-files.c:2838 ../src/cocon-files.c:2888
+msgid "_Delete"
+msgstr ""
+
+#: ../src/cocon-files.c:2884
+#, c-format
+msgid "Permanently delete “%s”?"
+msgstr ""
+
+#: ../src/cocon-files.c:2885
+#, c-format
+msgid "Permanently delete %d item?"
+msgid_plural "Permanently delete %d items?"
+msgstr[0] ""
+
+#: ../src/cocon-files.c:2906
+msgid "Could not restore the item"
+msgstr ""
+
+#: ../src/cocon-files.c:2930
+msgid "Empty the trash?"
+msgstr ""
+
+#: ../src/cocon-files.c:2931 ../src/cocon-files.c:3990
+#: ../src/cocon-files.c:5908
+msgid "_Empty Trash"
+msgstr ""
+
+#: ../src/cocon-files.c:3118 ../src/cocon-files.c:3313
+msgid "Please enter a valid name."
+msgstr ""
+
+#: ../src/cocon-files.c:3120 ../src/cocon-files.c:3315
+msgid "Names cannot contain “/”."
+msgstr ""
+
+#: ../src/cocon-files.c:3126 ../src/cocon-files.c:3323
+#, c-format
+msgid "“%s” already exists."
+msgstr ""
+
+#: ../src/cocon-files.c:3224
+msgid "Folder name"
+msgstr ""
+
+#: ../src/cocon-files.c:3225
+msgid "File name"
+msgstr ""
+
+#: ../src/cocon-files.c:3225
+msgid "Rename"
+msgstr ""
+
+#: ../src/cocon-files.c:3232 ../src/cocon-files.c:3384
+msgid "C_reate"
+msgstr ""
+
+#: ../src/cocon-files.c:3232
+msgid "_Rename"
+msgstr ""
+
+#: ../src/cocon-files.c:3276
+msgid "New Folder"
+msgstr ""
+
+#: ../src/cocon-files.c:3276
+msgid "New File"
+msgstr ""
+
+#: ../src/cocon-files.c:3355
+msgid "Archive"
+msgstr ""
+
+#: ../src/cocon-files.c:3370
+msgid "Archive name"
+msgstr ""
+
+#: ../src/cocon-files.c:3469
+#, c-format
+msgid "%s, %d item inside"
+msgid_plural "%s, %d items inside"
+msgstr[0] ""
+
+#: ../src/cocon-files.c:3528
+msgid "Could not change the permissions"
+msgstr ""
+
+#: ../src/cocon-files.c:3544
+msgid "Executable"
+msgstr ""
+
+#: ../src/cocon-files.c:3547
+msgid "Allow running it as a program"
+msgstr ""
+
+#: ../src/cocon-files.c:3569
+msgid "Properties"
+msgstr ""
+
+#: ../src/cocon-files.c:3619 ../src/cocon-files.c:5679
+msgid "Type"
+msgstr ""
+
+#: ../src/cocon-files.c:3622 ../src/cocon-files.c:3625
+#: ../src/cocon-files.c:3648 ../src/cocon-files.c:5678
+msgid "Size"
+msgstr ""
+
+#: ../src/cocon-files.c:3625 ../src/cocon-files.c:3648
+msgid "Computing…"
+msgstr ""
+
+#: ../src/cocon-files.c:3628
+msgid "Link to"
+msgstr ""
+
+#: ../src/cocon-files.c:3629
+msgid "Location"
+msgstr ""
+
+#: ../src/cocon-files.c:3630
+msgid "Original location"
+msgstr ""
+
+#: ../src/cocon-files.c:3632 ../src/cocon-files.c:5680
+msgid "Modified"
+msgstr ""
+
+#: ../src/cocon-files.c:3633
+msgid "Permissions"
+msgstr ""
+
+#: ../src/cocon-files.c:3735
+msgid "Could not open as root"
+msgstr ""
+
+#: ../src/cocon-files.c:3822
+msgid "Could not take a screenshot"
+msgstr ""
+
+#: ../src/cocon-files.c:3908
+msgid "_Restore"
+msgstr ""
+
+#: ../src/cocon-files.c:3910
+msgid "_Delete Permanently"
+msgstr ""
+
+#: ../src/cocon-files.c:3912 ../src/cocon-files.c:3959
+#: ../src/cocon-files.c:4010
+msgid "_Properties"
+msgstr ""
+
+#: ../src/cocon-files.c:3917
+msgid "_Open"
+msgstr ""
+
+#: ../src/cocon-files.c:3919
+msgid "Open in New _Window"
+msgstr ""
+
+#: ../src/cocon-files.c:3921
+msgid "Open _With"
+msgstr ""
+
+#: ../src/cocon-files.c:3941
+msgid "Other _Application…"
+msgstr ""
+
+#: ../src/cocon-files.c:3946
+msgid "E_xtract Here"
+msgstr ""
+
+#: ../src/cocon-files.c:3948
+msgid "Compr_ess…"
+msgstr ""
+
+#: ../src/cocon-files.c:3950
+msgid "Cu_t"
+msgstr ""
+
+#: ../src/cocon-files.c:3951
+msgid "_Copy"
+msgstr ""
+
+#: ../src/cocon-files.c:3953
+msgid "_Paste Into Folder"
+msgstr ""
+
+#: ../src/cocon-files.c:3956
+msgid "Rena_me…"
+msgstr ""
+
+#: ../src/cocon-files.c:3957
+msgid "Move to T_rash"
+msgstr ""
+
+#: ../src/cocon-files.c:3967 ../src/cocon-files.c:3994
+#: ../src/cocon-files.c:5566
+msgid "New _Folder…"
+msgstr ""
+
+#: ../src/cocon-files.c:3969 ../src/cocon-files.c:3996
+#: ../src/cocon-files.c:5567
+msgid "New _Empty File…"
+msgstr ""
+
+#: ../src/cocon-files.c:3970 ../src/cocon-files.c:3997
+msgid "_Paste"
+msgstr ""
+
+#: ../src/cocon-files.c:3971 ../src/cocon-files.c:3999
+msgid "Select _All"
+msgstr ""
+
+#: ../src/cocon-files.c:3973 ../src/cocon-files.c:4007
+#: ../src/cocon-files.c:5569
+msgid "Open _Terminal Here"
+msgstr ""
+
+#: ../src/cocon-files.c:3978
+msgid "Add a _Desktop"
+msgstr ""
+
+#: ../src/cocon-files.c:3980
+msgid "_Remove a Desktop"
+msgstr ""
+
+#: ../src/cocon-files.c:3983
+msgid "Desktop _Background…"
+msgstr ""
+
+#: ../src/cocon-files.c:3985
+msgid "Take a _Screenshot…"
+msgstr ""
+
+#: ../src/cocon-files.c:4000 ../src/cocon-files.c:5582
+msgid "Show _Hidden Files"
+msgstr ""
+
+#: ../src/cocon-files.c:4009 ../src/cocon-files.c:5571
+msgid "Open as _Root"
+msgstr ""
+
+#. TRANSLATORS: %s is a size, "16 GB Volume"
+#: ../src/cocon-files.c:4918
+#, c-format
+msgid "%s Volume"
+msgstr ""
+
+#: ../src/cocon-files.c:4920
+msgid "Internal disk"
+msgstr ""
+
+#: ../src/cocon-files.c:4920
+msgid "USB drive"
+msgstr ""
+
+#: ../src/cocon-files.c:5122 ../src/cocon-files.c:5140
+msgid "Could not mount the drive"
+msgstr ""
+
+#: ../src/cocon-files.c:5123 ../src/cocon-files.c:5141
+msgid "Could not unmount the drive"
+msgstr ""
+
+#: ../src/cocon-files.c:5191
+msgid "Unmount"
+msgstr ""
+
+#: ../src/cocon-files.c:5513
+msgid "Simple and fast file manager for SliTaz"
+msgstr ""
+
+#: ../src/cocon-files.c:5551
+msgid "Zoom Out"
+msgstr ""
+
+#: ../src/cocon-files.c:5555
+msgid "Zoom In"
+msgstr ""
+
+#: ../src/cocon-files.c:5568
+msgid "New _Window"
+msgstr ""
+
+#: ../src/cocon-files.c:5576
+msgid "Add to _Bookmarks"
+msgstr ""
+
+#: ../src/cocon-files.c:5577
+msgid "Connect to _Server…"
+msgstr ""
+
+#: ../src/cocon-files.c:5587
+msgid "Sort by _Name"
+msgstr ""
+
+#: ../src/cocon-files.c:5588
+msgid "Sort by _Size"
+msgstr ""
+
+#: ../src/cocon-files.c:5589
+msgid "Sort by _Date"
+msgstr ""
+
+#: ../src/cocon-files.c:5590
+msgid "Sort by _Type"
+msgstr ""
+
+#: ../src/cocon-files.c:5591
+msgid "_Reversed Order"
+msgstr ""
+
+#: ../src/cocon-files.c:5596
+msgid "_About Cocon Files"
+msgstr ""
+
+#: ../src/cocon-files.c:5677
+msgid "Name"
+msgstr ""
+
+#: ../src/cocon-files.c:5794
+msgid "Back"
+msgstr ""
+
+#: ../src/cocon-files.c:5795
+msgid "Forward"
+msgstr ""
+
+#: ../src/cocon-files.c:5827
+msgid "Grid or list (Ctrl+1, Ctrl+2)"
+msgstr ""
+
+#: ../src/cocon-files.c:5833
+msgid "Search (Ctrl+F)"
+msgstr ""
+
+#: ../src/cocon-files.c:5842
+msgid "Root"
+msgstr ""
+
+#: ../src/cocon-files.c:6525
+msgid "Desktop"
+msgstr ""
+
+#: ../src/cocon-files.c:6645
+msgid "Could not open the preferences"
+msgstr ""
+
+#: ../src/cocon-files.c:6805
+msgid "Show the desktop icons and the wallpaper"
+msgstr ""

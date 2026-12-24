@@ -1,0 +1,201 @@
+# Japanese translations for cocon-ctrl package.
+# Copyright (C) 2026 THE cocon-ctrl'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the cocon-ctrl package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cocon-ctrl\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 21:57+0900\n"
+"PO-Revision-Date: 2026-12-24 21:57+0900\n"
+"Last-Translator: NAME <MAIL>\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ../src/cocon-ctrl.c:999
+#, c-format
+msgid "%d%% left, the system shuts down now."
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1000
+#, c-format
+msgid "%d%% left, plug in the charger."
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1002
+msgid "Battery critically low"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1002
+msgid "Battery low"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1674
+msgid "Easier on the eyes"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1674
+msgid "Bright and clear"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1728
+#, c-format
+msgid "%s · %d%%"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1731 ../src/cocon-ctrl.c:1791 ../src/cocon-ctrl.c:1800
+#: ../src/cocon-ctrl.c:1927
+msgid "On"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1731 ../src/cocon-ctrl.c:1791 ../src/cocon-ctrl.c:1800
+#: ../src/cocon-ctrl.c:1927
+msgid "Off"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1741
+msgid "Offline"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1751
+#, c-format
+msgid "Wired · %d Gb/s"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1752
+#, c-format
+msgid "Wired · %d Mb/s"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1753
+msgid "Wired"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1767
+#, c-format
+msgid "%.1f / %.1f GB"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1810
+msgid "No sound device"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1814
+msgid "Muted"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1815 ../src/cocon-ctrl.c:1830 ../src/cocon-ctrl.c:1972
+#: ../src/cocon-ctrl.c:2034
+#, c-format
+msgid "%d%%"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1842
+msgid "Charging"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1843
+msgid "Discharging"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1844
+msgid "Full"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1844
+msgid "Unknown"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:1846
+#, c-format
+msgid "%d%% · %s"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2291
+msgid "Networks…"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2296
+msgid "Wi-Fi"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2304
+msgid "Devices…"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2309
+msgid "Bluetooth"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2317
+msgid "Dark mode"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2323
+msgid "Theme not installed"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2338
+msgid "Open mixer (right-click: mute)"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2343
+msgid "Sound"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2350
+msgid "Mixer control driven by the slider"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2363
+msgid "Brightness"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2373
+msgid "Battery"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2375
+msgid "Network"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2376
+msgid "Memory"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2394
+msgid "Desktop Preferences"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2400
+msgid "Packages"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2401
+msgid "System"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2402
+msgid "Monitor"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2423
+msgid "Lock Screen"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2438
+msgid "Log Out"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2439
+msgid "Restart"
+msgstr ""
+
+#: ../src/cocon-ctrl.c:2440
+msgid "Shut Down"
+msgstr ""

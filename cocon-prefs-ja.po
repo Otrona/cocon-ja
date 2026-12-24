@@ -1,0 +1,757 @@
+# Japanese translations for cocon-prefs package.
+# Copyright (C) 2026 THE cocon-prefs'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the cocon-prefs package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: cocon-prefs\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 21:57+0900\n"
+"PO-Revision-Date: 2026-12-24 21:57+0900\n"
+"Last-Translator: NAME <MAIL>\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ../src/cocon-prefs.c:272
+msgid "SliTaz orange"
+msgstr ""
+
+#: ../src/cocon-prefs.c:272
+msgid "Blue"
+msgstr ""
+
+#: ../src/cocon-prefs.c:273
+msgid "Green"
+msgstr ""
+
+#: ../src/cocon-prefs.c:273
+msgid "Purple"
+msgstr ""
+
+#: ../src/cocon-prefs.c:274
+msgid "Burgundy"
+msgstr ""
+
+#: ../src/cocon-prefs.c:274
+msgid "Slate"
+msgstr ""
+
+#: ../src/cocon-prefs.c:442
+msgid "Dark mode (in use)"
+msgstr ""
+
+#: ../src/cocon-prefs.c:442
+msgid "Light mode (in use)"
+msgstr ""
+
+#: ../src/cocon-prefs.c:443
+msgid "Dark mode"
+msgstr ""
+
+#: ../src/cocon-prefs.c:443
+msgid "Light mode"
+msgstr ""
+
+#: ../src/cocon-prefs.c:488
+msgid "Choose a wallpaper"
+msgstr ""
+
+#: ../src/cocon-prefs.c:490
+msgid "Images"
+msgstr ""
+
+#: ../src/cocon-prefs.c:496
+msgid "Image"
+msgstr ""
+
+#: ../src/cocon-prefs.c:498
+msgid "Fill"
+msgstr ""
+
+#: ../src/cocon-prefs.c:498
+msgid "Fit"
+msgstr ""
+
+#: ../src/cocon-prefs.c:498
+msgid "Center"
+msgstr ""
+
+#: ../src/cocon-prefs.c:498
+msgid "Tile"
+msgstr ""
+
+#: ../src/cocon-prefs.c:499
+msgid "Stretch"
+msgstr ""
+
+#: ../src/cocon-prefs.c:499
+msgid "Color only"
+msgstr ""
+
+#: ../src/cocon-prefs.c:502
+msgid "Placement"
+msgstr ""
+
+#: ../src/cocon-prefs.c:504
+msgid "Background color"
+msgstr ""
+
+#: ../src/cocon-prefs.c:504
+msgid "Around the image, or alone"
+msgstr ""
+
+#: ../src/cocon-prefs.c:584 ../src/cocon-prefs.c:585
+msgid "None"
+msgstr ""
+
+#: ../src/cocon-prefs.c:584
+msgid "Slight"
+msgstr ""
+
+#: ../src/cocon-prefs.c:584
+msgid "Medium"
+msgstr ""
+
+#: ../src/cocon-prefs.c:584
+msgid "Full"
+msgstr ""
+
+#: ../src/cocon-prefs.c:585
+msgid "RGB (most screens)"
+msgstr ""
+
+#: ../src/cocon-prefs.c:585
+msgid "BGR"
+msgstr ""
+
+#: ../src/cocon-prefs.c:586
+msgid "Vertical RGB"
+msgstr ""
+
+#: ../src/cocon-prefs.c:586
+msgid "Vertical BGR"
+msgstr ""
+
+#: ../src/cocon-prefs.c:587
+msgid "Fonts"
+msgstr ""
+
+#: ../src/cocon-prefs.c:593
+msgid "Interface font"
+msgstr ""
+
+#: ../src/cocon-prefs.c:593
+msgid "Menus, buttons and window text"
+msgstr ""
+
+#: ../src/cocon-prefs.c:600
+msgid "Smooth edges"
+msgstr ""
+
+#: ../src/cocon-prefs.c:600
+msgid "Antialiasing"
+msgstr ""
+
+#: ../src/cocon-prefs.c:612
+msgid "Hinting"
+msgstr ""
+
+#: ../src/cocon-prefs.c:612
+msgid "Fits the letters to the pixel grid: sharper, less faithful"
+msgstr ""
+
+#: ../src/cocon-prefs.c:618
+msgid "Subpixel"
+msgstr ""
+
+#: ../src/cocon-prefs.c:618
+msgid "Order of the color dots of the screen; none for a projector or a CRT"
+msgstr ""
+
+#: ../src/cocon-prefs.c:659
+msgid "Cursor"
+msgstr ""
+
+#: ../src/cocon-prefs.c:677
+msgid "Theme"
+msgstr ""
+
+#: ../src/cocon-prefs.c:677
+msgid "The desktop and the window frames follow at the next login"
+msgstr ""
+
+#: ../src/cocon-prefs.c:690
+msgid "Size"
+msgstr ""
+
+#: ../src/cocon-prefs.c:695
+msgid "Appearance"
+msgstr ""
+
+#: ../src/cocon-prefs.c:698
+msgid "Style"
+msgstr ""
+
+#: ../src/cocon-prefs.c:701
+msgid "Light"
+msgstr ""
+
+#: ../src/cocon-prefs.c:702
+msgid "Dark"
+msgstr ""
+
+#: ../src/cocon-prefs.c:710
+msgid "Mode"
+msgstr ""
+
+#: ../src/cocon-prefs.c:710
+msgid "Windows, icons, panel and terminals"
+msgstr ""
+
+#: ../src/cocon-prefs.c:711
+msgid "Accent"
+msgstr ""
+
+#: ../src/cocon-prefs.c:711
+msgid "Selections, menus and highlights"
+msgstr ""
+
+#: ../src/cocon-prefs.c:751 ../src/cocon-prefs.c:752 ../src/cocon-prefs.c:2142
+msgid "Panel"
+msgstr ""
+
+#: ../src/cocon-prefs.c:753
+msgid "Height"
+msgstr ""
+
+#: ../src/cocon-prefs.c:753 ../src/cocon-prefs.c:1082
+msgid "In pixels"
+msgstr ""
+
+#: ../src/cocon-prefs.c:754
+msgid "Clock"
+msgstr ""
+
+#: ../src/cocon-prefs.c:755
+msgid "Date"
+msgstr ""
+
+#: ../src/cocon-prefs.c:755
+msgid "Short date before the time"
+msgstr ""
+
+#: ../src/cocon-prefs.c:756
+msgid "Seconds"
+msgstr ""
+
+#: ../src/cocon-prefs.c:757
+msgid "Week numbers"
+msgstr ""
+
+#: ../src/cocon-prefs.c:757
+msgid "In the calendar"
+msgstr ""
+
+#: ../src/cocon-prefs.c:758
+msgid "On the right"
+msgstr ""
+
+#: ../src/cocon-prefs.c:758
+msgid "Off: at the center of the panel"
+msgstr ""
+
+#: ../src/cocon-prefs.c:760 ../src/cocon-prefs.c:1692
+#: ../src/cocon-prefs.c:1693
+msgid "Windows"
+msgstr ""
+
+#: ../src/cocon-prefs.c:761
+msgid "Window titles"
+msgstr ""
+
+#: ../src/cocon-prefs.c:761
+msgid "Off: icons only"
+msgstr ""
+
+#: ../src/cocon-prefs.c:762
+msgid "Windows of every desktop"
+msgstr ""
+
+#: ../src/cocon-prefs.c:763
+msgid "Notifications"
+msgstr ""
+
+#: ../src/cocon-prefs.c:764
+msgid "Show notifications"
+msgstr ""
+
+#: ../src/cocon-prefs.c:765
+msgid "Off: another notification daemon can be used"
+msgstr ""
+
+#: ../src/cocon-prefs.c:766
+msgid "Duration"
+msgstr ""
+
+#: ../src/cocon-prefs.c:766
+msgid "Seconds on screen, unless the app sets it"
+msgstr ""
+
+#: ../src/cocon-prefs.c:780
+msgid "Screen and lock"
+msgstr ""
+
+#: ../src/cocon-prefs.c:781
+msgid "Screen"
+msgstr ""
+
+#: ../src/cocon-prefs.c:782
+msgid "Turn the screen off after"
+msgstr ""
+
+#: ../src/cocon-prefs.c:782
+msgid "Minutes without input, 0 = never"
+msgstr ""
+
+#: ../src/cocon-prefs.c:784 ../src/cocon-prefs.c:1923
+msgid "Session"
+msgstr ""
+
+#: ../src/cocon-prefs.c:785
+msgid "Lock the session after"
+msgstr ""
+
+#: ../src/cocon-prefs.c:786
+msgid ""
+"Minutes without input, 0 = never. Your windows stay open, your password "
+"unlocks"
+msgstr ""
+
+#: ../src/cocon-prefs.c:788
+msgid "Lock before suspend"
+msgstr ""
+
+#: ../src/cocon-prefs.c:788
+msgid "From the logout dialog"
+msgstr ""
+
+#: ../src/cocon-prefs.c:790
+msgid "Lock now"
+msgstr ""
+
+#: ../src/cocon-prefs.c:790
+msgid "Also with Super+L"
+msgstr ""
+
+#: ../src/cocon-prefs.c:791
+msgid "Lock"
+msgstr ""
+
+#: ../src/cocon-prefs.c:992
+msgid "Add an application"
+msgstr ""
+
+#: ../src/cocon-prefs.c:997
+msgid "Search applications…"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1040
+msgid "Move up"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1042
+msgid "Move down"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1049
+msgid "Remove from the dock"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1053
+msgid "No favorite yet: add one below"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1065
+msgid "Add to the dock"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1076 ../src/cocon-prefs.c:1077
+#: ../src/cocon-prefs.c:2143
+msgid "Dock"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1081
+msgid "Show the dock"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1081
+msgid "At the bottom, hidden when a window covers it"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1082
+msgid "Icon size"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1084
+msgid "Favorites"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1085
+msgid "Shared with the Dash: the same list shows in its Favorites"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1112
+msgid "Web browser"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1113
+msgid "Terminal"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1114
+msgid "Text editor"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1231 ../src/cocon-prefs.c:2145
+msgid "Applications"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1232
+msgid "Default applications"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1437
+msgid "Mouse and keyboard"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1439
+msgid "Mouse"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1440 ../src/cocon-prefs.c:1464
+msgid "Slow"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1440 ../src/cocon-prefs.c:1464
+msgid "Fast"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1442
+msgid "Pointer speed"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1446
+msgid "Left-handed"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1446
+msgid "Swap the left and right buttons"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1449
+msgid "Touchpad"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1453
+msgid "Tap to click"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1457
+msgid "Natural scrolling"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1457
+msgid "Content follows the fingers"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1460
+msgid "Keyboard"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1461
+msgid "Short"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1461
+msgid "Long"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1463
+msgid "Repeat delay"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1463
+msgid "Before a held key repeats"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1466
+msgid "Repeat speed"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1467
+msgid "The keyboard layout is a system setting: see trame."
+msgstr ""
+
+#: ../src/cocon-prefs.c:1626
+msgid "Applications (Dash)"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1627 ../src/cocon-prefs.c:2144
+msgid "Quick settings"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1628
+msgid "Switch between windows"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1629
+msgid "Close the window"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1630
+msgid "Show the desktop"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1631
+msgid "Lock the screen"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1632
+msgid "Screenshot (with Alt: the window, Shift: an area)"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1633
+msgid "Go to desktop 1 to 4"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1634
+msgid "Previous or next desktop"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1635
+msgid "On the desktop: previous or next desktop"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1636
+msgid "On a window: previous or next desktop"
+msgstr ""
+
+#. key names that differ on French keyboards (Maj, Impr. écran…)
+#: ../src/cocon-prefs.c:1639
+msgid "Shift"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1639
+msgid "Print"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1639
+msgid "Wheel"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1668
+msgid "Shortcuts"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1670
+msgid "Most used"
+msgstr ""
+
+#. the one thing a new user cannot guess
+#: ../src/cocon-prefs.c:1676
+msgid "Super is the key with the Windows logo, between Ctrl and Alt."
+msgstr ""
+
+#: ../src/cocon-prefs.c:1684
+msgid "More help"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1685 ../src/cocon-prefs.c:2149
+msgid "Welcome to SliTaz"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1685
+msgid "Where to start, handbook, forum, report a problem"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1686
+msgid "Open"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1699
+msgid "Rounded corners"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1699
+msgid "Maximized windows keep square corners"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1705
+msgid "Focus follows the mouse"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1706
+msgid "A window gets the keyboard when the pointer enters it"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1707
+msgid "Desktops"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1713
+msgid "Number of desktops"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1713
+msgid "Shown as buttons in the panel"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1715
+msgid "More"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1716
+msgid "Openbox settings"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1716
+msgid "Window themes, title bar, margins…"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1717
+msgid "More options…"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1829
+msgid "Saved"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1829
+msgid "Not saved"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1910
+msgid "Login"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1911
+msgid "Automatic login"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1913
+msgid "Nobody"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1921
+msgid "User"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1921
+msgid "Logged in without a password, once per boot"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1922
+msgid "Last session used"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1923
+msgid "The desktop it opens: Cocon, LXDE, Openbox…"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1927
+msgid "Save"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1932
+msgid "Needs the administrator password"
+msgstr ""
+
+#: ../src/cocon-prefs.c:1941
+msgid ""
+"The login manager is not cocon-dm: these settings apply once "
+"LOGIN_MANAGER=\"cocon-dm\" is set in /etc/rcS.conf."
+msgstr ""
+
+#: ../src/cocon-prefs.c:2088
+msgid "Remove from startup"
+msgstr ""
+
+#: ../src/cocon-prefs.c:2101
+msgid "Nothing to start besides the desktop itself"
+msgstr ""
+
+#: ../src/cocon-prefs.c:2113
+msgid "Start with the session"
+msgstr ""
+
+#: ../src/cocon-prefs.c:2124
+msgid "Startup"
+msgstr ""
+
+#: ../src/cocon-prefs.c:2125
+msgid "Started with the session"
+msgstr ""
+
+#: ../src/cocon-prefs.c:2141
+msgid "Files and desktop"
+msgstr ""
+
+#: ../src/cocon-prefs.c:2146
+msgid "System Monitor"
+msgstr ""
+
+#: ../src/cocon-prefs.c:2147
+msgid "Media Player"
+msgstr ""
+
+#: ../src/cocon-prefs.c:2148
+msgid "Screenshot"
+msgstr ""
+
+#: ../src/cocon-prefs.c:2259
+#, c-format
+msgid "%.1f MiB"
+msgstr ""
+
+#: ../src/cocon-prefs.c:2293
+#, c-format
+msgid "%s, %d process"
+msgid_plural "%s, %d processes"
+msgstr[0] ""
+
+#: ../src/cocon-prefs.c:2302
+msgid "No Cocon tool is running"
+msgstr ""
+
+#: ../src/cocon-prefs.c:2305
+msgid "Total"
+msgstr ""
+
+#: ../src/cocon-prefs.c:2322
+#, c-format
+msgid "%s, %.1f %% of the RAM"
+msgstr ""
+
+#: ../src/cocon-prefs.c:2348
+msgid "Memory"
+msgstr ""
+
+#: ../src/cocon-prefs.c:2350
+msgid "Cocon desktop"
+msgstr ""
+
+#: ../src/cocon-prefs.c:2351
+msgid ""
+"Memory shared by several programs is split between them, so the total is "
+"what the Cocon desktop really uses. What you do not need can be turned off "
+"in Startup."
+msgstr ""
+
+#: ../src/cocon-prefs.c:2380
+msgid "Cocon Desktop Preferences"
+msgstr ""
