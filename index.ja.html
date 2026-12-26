@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>SliTaz Doc - 公式ドキュメント</title>
+	<meta name="description" content="Official SliTaz GNU/Linux documentation: handbook, release notes, tool manuals and the original scratchbook">
+	<link rel="shortcut icon" href="favicon.ico">
+	<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+	<link rel="apple-touch-icon" href="apple-touch-icon.png">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="header">
+	<input type="checkbox" id="nav-toggle">
+	<div class="top">
+		<h1><a href="index.ja.html"><img src="images/slitaz-spider-orange.svg" alt="" width="40" height="40">SliTaz Doc</a></h1>
+		<nav id="network" aria-label="SliTaz network">
+			<ul>
+				<li><a href="https://www.slitaz.org/">Home</a></li>
+				<li><a href="https://doc.slitaz.org/">Doc</a></li>
+				<li><a href="https://wiki.slitaz.org/">Wiki</a></li>
+				<li><a href="https://maille.slitaz.org/">Forum</a></li>
+				<li><a href="https://filature.slitaz.org/bugs">Bugs</a></li>
+				<li><a href="https://hg.slitaz.org/?sort=lastchange">Repos</a></li>
+			</ul>
+		</nav>
+		<label for="nav-toggle" id="nav-burger" aria-label="Menu">&#9776;</label>
+	</div>
+	<nav id="nav" aria-label="SliTaz Doc">
+		<ul>
+			<li><a href="handbook/index.html">Handbook</a></li>
+			<li><a href="pocket/index.html">Pocket Guide</a></li>
+			<li><a href="releases/index.html">Release notes</a></li>
+			<li><a href="index.ja.html#manuals">Manuals</a></li>
+			<li class="tab"><a href="handbook/get.html">Get SliTaz</a></li>
+		</ul>
+	</nav>
+</header>
+
+<main id="content" class="home">
+
+<section class="lead">
+<div class="part">
+	<p class="kicker">公式ドキュメント</p>
+	<h2>SliTaz ドキュメント</h2>
+
+	<p class="lead">
+		SliTaz GNU/Linux の公式ドキュメントです。開発者およびコントリビューターによって執筆され、常に最新の状態に保たれています。簡潔かつ最新であり、対象リリースでの動作確認済みです。
+	</p>
+	<p class="lang-banner">このページは以下の言語でも利用できます: <a href="./" hreflang="en" lang="en">English</a> - <a href="index.ko.html" hreflang="ko" lang="ko">한국어</a> - <a href="index.tr.html" hreflang="tr" lang="tr">Türkçe</a></p>
+	<div class="cards">
+		<div class="card">
+			<h3><a href="pocket/">Pocket Guide</a></h3>
+			<p>SliTaz を1ページに凝縮：初心者や他のディストリビューションから移行してきた方向けに、すぐに必要なコマンドとファイル構成をまとめました。各デスクトップ ISO の Dash からもアクセスできます。</p>
+		</div>
+		<div class="card">
+			<h3><a href="handbook/">Handbook</a></h3>
+			<p>SliTaz 5.1 の入手、起動、インストール、および使用方法：デスクトップ、パッケージ管理、各種設定、ネットワーク、システム管理、そして独自システムの構築までを網羅しています。</p>
+		</div>
+		<div class="card">
+			<h3><a href="releases/">Release notes</a></h3>
+			<p>SliTaz 1.0（2008年）から SliTaz 5.1 までの各安定版リリースで追加・変更された内容を、執筆当時の各言語で掲載しています。</p>
+		</div>
+	</div>
+</div>
+</section>
+
+<section class="band" id="manuals">
+<div class="part">
+	<h3>ツールマニュアル</h3>
+	<p class="intro">
+		各ツールリポジトリ内で執筆・管理されている SliTaz ツールのマニュアルです。
+	</p>
+	<div class="cards four">
+		<div class="card small">
+			<h3><a href="manuals/spk/spk.en.html">Spk</a></h3>
+			<p>パッケージツールセット。パッケージ管理の新しい標準手法（<code>tazpkg</code> は現在これのラッパーとなっています）</p>
+			<p class="langs">他言語版: <a href="manuals/spk/spk.pt.html" hreflang="pt-PT" lang="pt-PT" title="Português (Portugal)">PT</a> · <a href="manuals/spk/spk.ru.html" hreflang="ru" lang="ru" title="Русский">RU</a> · <a href="manuals/spk/spk.ko.html" hreflang="ko" lang="ko" title="한국어">KO</a></p>
+		</div>
+		<div class="card small">
+			<h3><a href="manuals/tazinst/tazinst.en.html">Tazinst</a></h3>
+			<p>インストーラー</p>
+			<p class="langs">他言語版: <a href="manuals/tazinst/tazinst.fr.html" hreflang="fr" lang="fr" title="Français">FR</a> · <a href="manuals/tazinst/tazinst.de.html" hreflang="de" lang="de" title="Deutsch">DE</a> · <a href="manuals/tazinst/tazinst.pt.html" hreflang="pt-PT" lang="pt-PT" title="Português (Portugal)">PT</a> · <a href="manuals/tazinst/tazinst.ko.html" hreflang="ko" lang="ko" title="한국어">KO</a></p>
+		</div>
+		<div class="card small">
+			<h3><a href="https://lab.slitaz.org/tazterm/">TazTerm</a></h3>
+			<p>画面分割機能を備えた軽量ターミナル（AI コーディングエージェントとの連携を想定して設計）</p>
+			<p class="langs">他言語版: <a href="tazterm/tazterm.ko.html" hreflang="ko" lang="ko" title="한국어">KO</a></p>
+		</div>
+		<div class="card small">
+			<h3><a href="manuals/metier/metier.en.html">Metier</a></h3>
+			<p>フレーバーから Live ISO イメージを構築</p>
+			<p class="langs">他言語版: <a href="manuals/metier/metier.ko.html" hreflang="ko" lang="ko" title="한국어">KO</a></p>
+		</div>
+		<div class="card small">
+			<h3><a href="manuals/trame/trame.en.html">Trame</a></h3>
+			<p>シェルからのシステム管理、および SliTaz パネルのバックエンド</p>
+			<p class="langs">他言語版: <a href="manuals/trame/trame.fr.html" hreflang="fr" lang="fr" title="Français">FR</a> · <a href="manuals/trame/trame.pt.html" hreflang="pt-PT" lang="pt-PT" title="Português (Portugal)">PT</a> · <a href="manuals/trame/trame.pt-br.html" hreflang="pt-BR" lang="pt-BR" title="Português (Brasil)">PT-BR</a> · <a href="manuals/trame/trame.tr.html" hreflang="tr" lang="tr" title="Türkçe">TR</a> · <a href="manuals/trame/trame.ko.html" hreflang="ko" lang="ko" title="한국어">KO</a></p>
+		</div>
+		<div class="card small">
+			<h3><a href="manuals/cocon/cocon.en.html">Cocon</a></h3>
+			<p>SliTaz デスクトップ：パネル、ドック、ファイル管理、ログイン画面、小型 GTK3 ツール群</p>
+			<p class="langs">他言語版: <a href="manuals/cocon/cocon.fr.html" hreflang="fr" lang="fr" title="Français">FR</a> · <a href="manuals/cocon/cocon.pt.html" hreflang="pt-PT" lang="pt-PT" title="Português (Portugal)">PT</a> · <a href="manuals/cocon/cocon.pt-br.html" hreflang="pt-BR" lang="pt-BR" title="Português (Brasil)">PT-BR</a> · <a href="manuals/cocon/cocon.tr.html" hreflang="tr" lang="tr" title="Türkçe">TR</a> · <a href="manuals/cocon/cocon.ko.html" hreflang="ko" lang="ko" title="한국어">KO</a></p>
+		</div>
+		<div class="card small">
+			<h3><a href="manuals/tisse/tisse.en.html">Tisse</a></h3>
+			<p>SliTaz の Wayland コンポジター</p>
+			<p class="langs">他言語版: <a href="manuals/tisse/tisse.fr.html" hreflang="fr" lang="fr" title="Français">FR</a> · <a href="manuals/tisse/tisse.pt.html" hreflang="pt-PT" lang="pt-PT" title="Português (Portugal)">PT</a> · <a href="manuals/tisse/tisse.pt-br.html" hreflang="pt-BR" lang="pt-BR" title="Português (Brasil)">PT-BR</a> · <a href="manuals/tisse/tisse.tr.html" hreflang="tr" lang="tr" title="Türkçe">TR</a> · <a href="manuals/tisse/tisse.ko.html" hreflang="ko" lang="ko" title="한국어">KO</a></p>
+		</div>
+		<div class="card small">
+			<h3><a href="manuals/toile/toile.en.html">Toile</a></h3>
+			<p>軽量ウェブブラウザ</p>
+			<p class="langs">他言語版: <a href="manuals/toile/toile.fr.html" hreflang="fr" lang="fr" title="Français">FR</a> · <a href="manuals/toile/toile.pt.html" hreflang="pt-PT" lang="pt-PT" title="Português (Portugal)">PT</a> · <a href="manuals/toile/toile.pt-br.html" hreflang="pt-BR" lang="pt-BR" title="Português (Brasil)">PT-BR</a> · <a href="manuals/toile/toile.tr.html" hreflang="tr" lang="tr" title="Türkçe">TR</a> · <a href="manuals/toile/toile.ko.html" hreflang="ko" lang="ko" title="한국어">KO</a></p>
+		</div>
+		<div class="card small">
+			<h3><a href="manuals/soie/soie.en.html">Soie</a></h3>
+			<p>HTML/CSS レンダリングエンジン、およびそれを搭載した <code>xsoie</code> ブラウザ</p>
+			<p class="langs">他言語版: <a href="manuals/soie/soie.fr.html" hreflang="fr" lang="fr" title="Français">FR</a> · <a href="manuals/soie/soie.pt.html" hreflang="pt-PT" lang="pt-PT" title="Português (Portugal)">PT</a> · <a href="manuals/soie/soie.pt-br.html" hreflang="pt-BR" lang="pt-BR" title="Português (Brasil)">PT-BR</a> · <a href="manuals/soie/soie.tr.html" hreflang="tr" lang="tr" title="Türkçe">TR</a> · <a href="manuals/soie/soie.ko.html" hreflang="ko" lang="ko" title="한국어">KO</a></p>
+		</div>
+		<div class="card small">
+			<h3><a href="manuals/reprise/reprise.en.html">Reprise</a></h3>
+			<p>SliTaz システムをオフラインで診断・修復</p>
+			<p class="langs">他言語版: <a href="manuals/reprise/reprise.fr.html" hreflang="fr" lang="fr" title="Français">FR</a> · <a href="manuals/reprise/reprise.pt.html" hreflang="pt-PT" lang="pt-PT" title="Português (Portugal)">PT</a> · <a href="manuals/reprise/reprise.pt-br.html" hreflang="pt-BR" lang="pt-BR" title="Português (Brasil)">PT-BR</a> · <a href="manuals/reprise/reprise.tr.html" hreflang="tr" lang="tr" title="Türkçe">TR</a> · <a href="manuals/reprise/reprise.ko.html" hreflang="ko" lang="ko" title="한국어">KO</a></p>
+		</div>
+		<div class="card small">
+			<h3><a href="manuals/cookutils/cookutils.en.html">Cookutils</a></h3>
+			<p>レシピからパッケージをビルド（クック）し、ビルドホストを運用</p>
+			<p class="langs">他言語版: <a href="manuals/cookutils/cookutils.fr.html" hreflang="fr" lang="fr" title="Français">FR</a> · <a href="manuals/cookutils/cookutils.de.html" hreflang="de" lang="de" title="Deutsch">DE</a> · <a href="manuals/cookutils/cookutils.pt.html" hreflang="pt-PT" lang="pt-PT" title="Português (Portugal)">PT</a> · <a href="manuals/cookutils/cookutils.ru.html" hreflang="ru" lang="ru" title="Русский">RU</a> · <a href="manuals/cookutils/cookutils.ko.html" hreflang="ko" lang="ko" title="한국어">KO</a></p>
+		</div>
+		<div class="card small">
+			<h3><a href="manuals/tazhelper/tazhelper.en.html">TazHelper</a></h3>
+			<p>cooking（開発版）ISO をテストし、レポートを送信</p>
+			<p class="langs">他言語版: <a href="manuals/tazhelper/tazhelper.pt.html" hreflang="pt-PT" lang="pt-PT" title="Português (Portugal)">PT</a> · <a href="manuals/tazhelper/tazhelper.ko.html" hreflang="ko" lang="ko" title="한국어">KO</a></p>
+		</div>
+	</div>
+</div>
+</section>
+
+<section>
+<div class="part">
+	<div class="cards two">
+		<div class="card">
+			<h3>コミュニティ Wiki</h3>
+			<p>
+				幅広いコミュニティによって執筆されたガイド、ハウツー、翻訳は <a href="https://wiki.slitaz.org/">wiki.slitaz.org</a> にまとめられています。長年にわたり蓄積された有益な知識が多数ありますが、一部は旧リリース向けに書かれたものです。Wiki と当サイトの記述が食い違う場合は、当サイトが現在のリリースに対応しています。
+			</p>
+		</div>
+		<div class="card">
+			<h3>ヘルプとサポート</h3>
+			<ul>
+				<li><a href="https://maille.slitaz.org/">フォーラム</a> - 質問やヒントの共有</li>
+				<li><a href="https://filature.slitaz.org/bugs">バグトラッカー</a> - またはデスクトップ上の <strong>Filature</strong> レポートツール</li>
+				<li><a href="https://pkgs.slitaz.org/">パッケージ</a> - パッケージデータベースの検索</li>
+				<li><a href="https://hg.slitaz.org/?sort=lastchange">ソースコード</a> - <a href="https://hg.slitaz.org/slitaz-doc/">当サイト</a>を含む Mercurial リポジトリ</li>
+			</ul>
+		</div>
+	</div>
+</div>
+</section>
+
+<section class="band">
+<div class="part">
+	<h3>歴史</h3>
+	<p class="intro">
+		20年前の SliTaz ドキュメントの原点：SliTaz の開発と並行して執筆され、当初から誰もが利用でき、再現可能なシステムづくりを支えてきました。
+	</p>
+	<div class="cards two">
+		<div class="card">
+			<h3><a href="scratchbook/">Scratchbook</a></h3>
+			<p>最初の SliTaz LiveCD をゼロからどのように構築したかをステップバイステップで記録した原典（執筆当時のまま保存）。</p>
+		</div>
+		<div class="card">
+			<h3><a href="cookbook/">Cookbook</a></h3>
+			<p>そのフランス語版（2007年〜2008年）：最初のパッケージと LiveCD がどのように構築（クック）されたかを、レシピ、<code>wok</code>（中華鍋）とそのツール群、起動スクリプト、リリース作業とともに解説。</p>
+		</div>
+	</div>
+</div>
+</section>
+
+</main>
+
+<footer id="footer">
+	Copyright &copy; 2006-2026 <a href="https://www.slitaz.org/">SliTaz GNU/Linux</a>
+	- Documentation under the
+	<a href="https://www.gnu.org/licenses/fdl.html">GNU FDL</a>
+</footer>
+
+</body>
+</html>
