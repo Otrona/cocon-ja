@@ -33,7 +33,7 @@ include("../../lib/html/header.html");
 		Web メール、個人 Web スペース</li>
 	<li><a href="/en/devel/sponsor.php">スポンサー</a> - SliTaz の開発を支援する
 		個人・団体</li>
-	<li><a href="/i18n.php">国際化プロジェクト</a> -
+	<li><a href="/ja/i18n.php">国際化プロジェクト</a> -
 		翻訳、目標、運営</li>
 	<li><a href="/en/artwork/">アートワーク</a> - SliTaz ロゴ、スパイダー、
 		デザイン資料とダウンロード</li>
@@ -77,7 +77,7 @@ include("../../lib/html/header.html");
 		レポートを送ります。</li>
 	<li>パッケージを新しいアップストリーム版へ更新するか、
 		<a href="https://cook.slitaz.org/">cook.slitaz.org</a> で失敗しているパッケージを修正します。</li>
-	<li>ウェブサイトやツールを翻訳します：<a href="/i18n.php">国際化プロジェクト</a> を参照してください。</li>
+	<li>ウェブサイトやツールを翻訳します：<a href="/ja/i18n.php">国際化プロジェクト</a> を参照してください。</li>
 	<li><a href="https://maille.slitaz.org/">フォーラム</a>で質問に答えます。</li>
 </ul>
 
